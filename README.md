@@ -1,5 +1,6 @@
 # Handwritten Digit Classifier
 # CSCI 4050U Final Project
+# Created by: Ismail Ahmed (100825490)
 
 This project is a simple application that recognizes handwritten digits (0-9). It uses a basic neural network built with PyTorch and trained on the MNIST dataset. The GUI, created with Tkinter, allows users to draw a digit and see the model's prediction in real-time.
 
